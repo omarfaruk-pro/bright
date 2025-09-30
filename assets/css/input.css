@@ -1,0 +1,294 @@
+@import url(https://db.onlinewebfonts.com/c/7b1afea76a3ef8f4dbe5a216aa857eb8?family=ABC+Diatype+Regular);
+@import url(https://db.onlinewebfonts.com/c/fbee28f49e99c472f1f569c6ddc24ebe?family=ABC+Diatype+Mono);
+@import url(https://db.onlinewebfonts.com/c/ca60ecf8682ee50619811d94af8db7d4?family=PP+Neue+Montreal);
+@import url(https://db.onlinewebfonts.com/c/f78ded712623f1ae701b6fa49add526b?family=PP+Neue+Montreal+Book);
+@import url(https://db.onlinewebfonts.com/c/b76e589398b734c21453bb17d93dd7ff?family=PP+Neue+Montreal+Medium);
+@import url(https://db.onlinewebfonts.com/c/99adcbf5786caf31880acfe5a5b7abcc?family=PP+Neue+Montreal+SemiBold);
+@import url(https://db.onlinewebfonts.com/c/49b13300202f25c085c731d216fab421?family=PT+Mono);
+@import url(https://db.onlinewebfonts.com/c/b820ad079bcb3b0bad2caa08a92d9ce7?family=Avenir+Next+World);
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-marine: #143757;
+    --color-dark-blue: #08244C;
+    --color-light-blue: #194D8E;
+    --color-gray: #98A2B3;
+    --color-light-gray: #f7f8f8;
+    --color-light-green: #12B76A;
+    --color-text-color: #526571;
+    --color-rich-black: #0E3D3D;
+    --font-avenir: "Avenir Next World", sans-serif;
+    --font-roboto: "Roboto", sans-serif;
+    --font-inter: "Inter", sans-serif;
+    --font-pt-mono: "PT Mono", sans-serif;
+    --font-diatype: "ABC Diatype Regular", sans-serif;
+    --font-diatype-mono: "ABC Diatype Mono", sans-serif;
+    --font-neue-montreal-bold: "PP Neue Montreal", sans-serif;
+    --font-neue-montreal: "PP Neue Montreal Book", sans-serif;
+    --font-neue-montreal-medium: "PP Neue Montreal Medium", sans-serif;
+    --font-neue-montreal-semibold: "PP Neue Montreal SemiBold", sans-serif;
+}
+
+
+.container {
+    @apply mx-auto max-w-[84rem] px-5 sm:px-4;
+}
+
+.tracking {
+    @apply tracking-wider;
+}
+
+.button1 {
+    @apply px-4 md:px-6 pt-2.5 pb-2.25 md:py-4 inline-flex justify-center items-center gap-3 rounded-2xl md:rounded-3xl text-sm md:text-xl leading-normal font-diatype;
+}
+
+.st-btn {
+    border-left: .1rem solid transparent;
+}
+
+.st-btn.active {
+    border-left: .1rem solid #F68944;
+}
+
+.st-content {
+    display: none;
+}
+
+.st-content.active {
+    display: block;
+    animation: atContentShow 0.3s ease-in-out;
+}
+
+@keyframes atContentShow {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.js-marquee-wrapper {
+    display: flex;
+}
+
+.js-marquee {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.feature .js-marquee-wrapper {
+    gap: 6.2rem;
+}
+
+.feature .js-marquee {
+    gap: 6.2rem;
+}
+
+.feature2 .js-marquee-wrapper {
+    gap: 7rem;
+}
+
+.feature2 .js-marquee {
+    gap: 7rem;
+}
+
+@media (max-width:768px) {
+    .feature .js-marquee-wrapper {
+        gap: 3rem;
+    }
+
+    .feature .js-marquee {
+        gap: 3rem;
+    }
+
+    .feature2 .js-marquee-wrapper {
+        gap: 3.5rem;
+    }
+
+    .feature2 .js-marquee {
+        gap: 3.5rem;
+    }
+
+    br {
+        display: none ! important;
+    }
+
+}
+
+
+
+#main-menu ul li a {
+    color: #475467;
+    cursor: pointer;
+}
+
+#main-menu ul li a:hover {
+    color: #143757;
+}
+
+.dropdown-wrap:hover>a>img {
+    transform: rotate(180deg);
+}
+
+.sub-menu {
+    opacity: 0;
+    visibility: hidden;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 14rem;
+    background-color: white;
+    padding: .8rem;
+    border-radius: .8rem;
+    transition: 0.4s ease-in-out;
+}
+
+.dropdown-wrap:hover .sub-menu {
+    opacity: 1;
+    visibility: visible;
+}
+
+#main-menu .sub-menu a {
+    padding: .6rem 0;
+    display: block;
+}
+
+@media (max-width: 768px) {
+
+
+    #main-menu {
+        position: fixed;
+        left: 0;
+        top: 0;
+        background-color: white;
+        width: 14rem;
+        padding: 1rem;
+        overflow-y: scroll;
+        transform: translateX(-100%);
+        transition: all 0.3s ease-in-out;
+        z-index: 5;
+        height: 100vh;
+    }
+
+    #main-menu.active {
+        transform: translateX(0);
+    }
+
+
+    #main-menu ul li {
+        width: 100%;
+    }
+
+    #main-menu ul li a {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    div#close-menu {
+        background-color: var(--colorGray);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .sub-menu {
+        opacity: 1;
+        visibility: visible;
+        max-height: 0;
+        transition: max-height 0.3s ease-in-out;
+        position: relative;
+        padding: 0 10px;
+        left: 0;
+        width: 100%;
+        overflow: hidden;
+        background-color: transparent;
+    }
+
+    .dropdown-wrap:hover>a>img {
+        transform: rotate(0);
+    }
+
+    .dropdown-wrap>a>img {
+        transform: rotate(0);
+    }
+
+    .dropdown-wrap.open>a>img {
+        transform: rotate(180deg);
+    }
+
+    .dropdown-wrap.open .sub-menu {
+        max-height: 500px;
+    }
+
+    #main-menu .sub-menu a {
+        justify-content: start;
+    }
+}
+
+
+
+
+
+
+/* ===========================
+    this is for accordion
+============================ */
+
+
+.accordion-item {
+    border-bottom: 1px solid #EAECF0;
+    padding-bottom: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.accordion-item:last-child {
+    margin-bottom: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.accordion-head img {
+    transform: rotate(180deg);
+    transition: all 0.4s ease-in-out;
+    opacity: .4;
+}
+
+.accordion-head.open img {
+    transform: rotate(0deg);
+    opacity: 1;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: .4s all ease-in-out;
+}
+
+.accordion-body {
+    margin-top: .5rem;
+    max-width: calc(100% - 1.5rem);
+}
+
+.banner .accordion-head img {
+    opacity: 1;
+}
+
+.banner .accordion-item {
+    border-color: #CDD2CF;
+    padding-block: 0;
+    margin-bottom: 0;
+}
+
+.banner .accordion-item .accordion-head {
+    padding-block: 1rem;
+}
+
+.banner .accordion-item .accordion-body {
+    padding-bottom: 1.5rem;
+    max-width: 100%;
+    margin-top: 0;
+}
