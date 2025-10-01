@@ -66,6 +66,23 @@
 }
 
 {
+  const stBtns = document.querySelectorAll(".rev-tab-btn");
+  const stContents = document.querySelectorAll(".rev-content");
+
+  stBtns.forEach((stBtn) => {
+    stBtn.addEventListener("click", () => {
+      const targetTab = stBtn.getAttribute("data-target");
+
+      stBtns.forEach((btn) => btn.classList.remove("active"));
+      stContents.forEach((stContent) => stContent.classList.remove("active"));
+
+      stBtn.classList.add("active");
+      document.getElementById(targetTab).classList.add("active");
+    });
+  });
+}
+
+{
   const stBtns = document.querySelectorAll(".st-btn");
   const stContents = document.querySelectorAll(".st-content");
 

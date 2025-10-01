@@ -10,7 +10,7 @@
 
 <body class="font-neue-montreal bg-white text-black">
     <!-- header -->
-    <header class="">
+    <header class="border-b-1 border-[#CDD2CF]">
         <div class="bg-marine flex justify-between items-center px-5 md:px-10 py-1.75 md:py-3">
             <div class="hidden md:block">
                 <p class="text-base text-white">Need Support? Contact Us @ <a href="tel:888-997-3851">888-997-3851</a>
@@ -37,8 +37,6 @@
             <div>
                 <a href="/"><img class="h-10" src="assets/images/logo-black.png" alt=""></a>
             </div>
-
-
             <div>
                 <nav id="main-menu" class="">
 
@@ -129,32 +127,31 @@
                     </ul>
                 </nav>
             </div>
-
-
             <div>
                 <div class="hidden md:flex">
                     <button><img class="w-14" src="assets/images/icons/search.svg" alt=""></button>
                     <button><img class="w-14" src="assets/images/icons/profile.svg" alt=""></button>
                     <button><img class="w-14" src="assets/images/icons/cart2.svg" alt=""></button>
                 </div>
-                <div class="hamburger" id="hamburger">
-                    <button class="md:hidden"><img class="w-14" src="assets/images/icons/hamburger.svg" alt=""></button>
+                <div class="hamburger h-12 md:h-14" id="hamburger">
+                    <button class="md:hidden"><img class="w-12 md:w-14" src="assets/images/icons/hamburger.svg"
+                            alt=""></button>
                 </div>
             </div>
         </div>
     </header>
     <main>
         <!-- details -->
-        <section class="py-20">
+        <section class="pt-3 pb-8 md:py-20">
             <div class="container">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div class="pr-8">
+                    <div class="md:pr-8">
                         <div>
-                            <div class="flex gap-3">
-                                <div class="w-[calc(100%-6.4rem)] shrink-0 grow-0">
+                            <div class="flex gap-2.5 md:gap-3 flex-row-reverse md:flex-row">
+                                <div class="w-68.5 md:w-[calc(100%-6.4rem)] shrink-0 md:grow-0">
                                     <img class="w-full" src="assets/images/thyroid-renew-4.png" alt="">
                                 </div>
-                                <div class="w-23 shrink-0 space-y-2.5">
+                                <div class="w-12.5 md:w-23 shrink-0 space-y-1 md:space-y-2.5">
                                     <img class="w-full rounded-lg" src="assets/images/usda-organic.svg" alt="">
                                     <img class="w-full rounded-lg" src="assets/images/usda-organic.svg" alt="">
                                     <img class="w-full rounded-lg" src="assets/images/usda-organic.svg" alt="">
@@ -162,29 +159,33 @@
                                     <img class="w-full rounded-lg" src="assets/images/usda-organic.svg" alt="">
                                 </div>
                             </div>
-                            <div class="grid grid-cols-2 gap-4 mt-4">
+                            <div class="grid grid-cols-5 md:grid-cols-2 gap-1.5 md:gap-4 mt-4">
                                 <div>
-                                    <img class="w-full border-1 border-[#CDD2CF] rounded-xl"
+                                    <img class="w-full border-1 border-[#CDD2CF] rounded-sm md:rounded-xl"
                                         src="assets/images/feature-1.png" alt="">
                                 </div>
                                 <div>
-                                    <img class="w-full border-1 border-[#CDD2CF] rounded-xl"
+                                    <img class="w-full border-1 border-[#CDD2CF] rounded-sm md:rounded-xl"
                                         src="assets/images/feature-2.jpg" alt="">
                                 </div>
                                 <div>
-                                    <img class="w-full border-1 border-[#CDD2CF] rounded-xl"
+                                    <img class="w-full border-1 border-[#CDD2CF] rounded-sm md:rounded-xl"
                                         src="assets/images/feature-3.png" alt="">
                                 </div>
                                 <div>
-                                    <img class="w-full border-1 border-[#CDD2CF] rounded-xl"
+                                    <img class="w-full border-1 border-[#CDD2CF] rounded-sm md:rounded-xl"
                                         src="assets/images/feature-4.png" alt="">
+                                </div>
+                                <div class="md:hidden">
+                                    <img class="w-full border-1 border-[#CDD2CF] rounded-sm md:rounded-xl"
+                                        src="assets/images/thyroid-renew-4.png" alt="">
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <div class="bg-[#fafafa] rounded-lg p-4 border-1 border-[#CDD2CF]">
+                    <div class="md:bg-[#fafafa] rounded-lg md:p-4 md:border-1 border-[#CDD2CF]">
                         <form action="#">
-                            <div class="flex gap-2 items-center mb-3 md:mb-2">
+                            <div class="flex gap-2 itmes-start md:items-center mb-3 md:mb-2">
                                 <div class="flex gap-1">
                                     <img class="w-4" src="assets/images/icons/star.svg" alt="">
                                     <img class="w-4" src="assets/images/icons/star.svg" alt="">
@@ -192,7 +193,10 @@
                                     <img class="w-4" src="assets/images/icons/star.svg" alt="">
                                     <img class="w-4" src="assets/images/icons/star-half.svg" alt="">
                                 </div>
-                                <p class="text-sm font-diatype  leading-normal ">50,000+ verified 5-star reviews</p>
+                                <p class="hidden md:block text-sm font-diatype  leading-normal ">50,000+ verified 5-star
+                                    reviews</p>
+                                <p class="md:hidden text-sm font-avenir -tracking-[0.02em]  leading-normal ">(3.5 stars)
+                                    • 10 reviews</p>
                             </div>
                             <h2 class="text-[2rem] md:text-[2.5rem] leading-[1.2]">Thyroid Renew</h2>
                             <div class="mt-3 md:mt-6 flex justify-between py-2 border-t border-b border-black">
@@ -203,101 +207,131 @@
                                     class="font-diatype text-sm md:text-lg leading-normal -tracking-[0.02em] font-bold flex gap-4.5 items-center">
                                     $54.95 <del class="font-diatype-mono font-normal text-[#aaa]">$79.99</del></p>
                             </div>
-                            <label for="oneTime" class="block border-1 border-[#aaa] rounded-sm px-6 pt-6 pb-3 mt-6">
+                            <label for="oneTime" class="block cursor-pointer group">
                                 <input type="radio" name="offer" hidden id="oneTime">
-                                <div class="flex justify-between">
-                                    <div class="flex gap-4">
-                                        <div class="h-6 w-6 rounded-full border-2 border-black shrink-0"></div>
-                                        <div>
-                                            <h4
-                                                class="font-diatype font-medium text-base md:text-lg -tracking-[0.02em]">
-                                                One-Time Purchase</h4>
-                                            <p
-                                                class="font-diatype leading-normal -tracking-[0.02em] text-[.815rem] md:text-sm text-[#aaa]">
-                                                30 servings</p>
+                                <div
+                                    class="border-1 border-[#aaa] rounded-sm px-6 pt-6 pb-3 mt-6 group-has-[input:checked]:border-2 group-has-[input:checked]:border-marine group-has-[input:checked]:bg-white">
+                                    <div class="flex justify-between">
+                                        <div class="flex gap-4">
+                                            <div
+                                                class="group-has-[input:checked]:border-8 group-has-[input:checked]:border-[#133B6D] h-6 w-6 rounded-full border-2 border-black shrink-0">
+                                            </div>
+                                            <div>
+                                                <h4
+                                                    class="font-diatype font-medium text-base md:text-lg -tracking-[0.02em]">
+                                                    One-Time Purchase</h4>
+                                                <p
+                                                    class="font-diatype leading-normal -tracking-[0.02em] text-[.815rem] md:text-sm text-[#aaa]">
+                                                    30 servings</p>
+                                            </div>
                                         </div>
-                                    </div>
-                                    <div>
-                                        <p class="font-diatype font-medium text-base md:text-lg -tracking-[0.02em]">
-                                            <del class="font-normal text-[#aaa] mr-2.5">$125</del> $125
-                                        </p>
-                                        <p
-                                            class="font-diatype leading-normal -tracking-[0.02em] text-xs md:text-sm text-[#aaa]">
-                                            ($0.87/per serving)</p>
+                                        <div>
+                                            <p class="font-diatype font-medium text-base md:text-lg -tracking-[0.02em]">
+                                                <del class="font-normal text-[#aaa] mr-2.5">$125</del> $125
+                                            </p>
+                                            <p
+                                                class="font-diatype leading-normal -tracking-[0.02em] text-xs md:text-sm text-[#aaa]">
+                                                ($0.87/per serving)</p>
+                                        </div>
                                     </div>
                                 </div>
                             </label>
-                            <label for="subscribe" class="block border-1 border-[#aaa] rounded-sm px-6 pt-6 pb-3 mt-6">
-                                <input type="radio" name="offer" hidden id="subscribe">
-                                <div class="flex justify-between">
-                                    <div class="flex gap-4">
-                                        <div class="h-6 w-6 rounded-full border-2 border-black shrink-0"></div>
+                            <label for="subscribe" class="block cursor-pointer group">
+                                <input type="radio" name="offer" hidden checked id="subscribe">
+                                <div
+                                    class=" border-1 border-[#aaa] rounded-sm md:px-6 md:pt-6 p-3 pt-12 mt-6 relative group-has-[input:checked]:border-2 group-has-[input:checked]:border-marine group-has-[input:checked]:bg-white">
+                                    <div class="flex justify-between">
+                                        <div class="flex gap-4">
+                                            <div
+                                                class="group-has-[input:checked]:border-8 group-has-[input:checked]:border-[#133B6D] h-6 w-6 rounded-full border-2 border-black shrink-0">
+                                            </div>
+                                            <div>
+                                                <h4
+                                                    class="font-diatype font-medium text-base md:text-lg -tracking-[0.02em] flex items-center">
+                                                    Subscribe & Save 15% <span
+                                                        class="absolute top-3 left-3 md:relative md:top-0 md:left-0 tracking-normal text-[.63rem] inline-block py-1.5 px-2.75 text-white bg-gradient-to-r from-[#F9AD57] via-[#C75361] to-[#C861C4] rounded-full md:ml-2.5 leading-[1.2]">Most
+                                                        Popular</span>
+                                                </h4>
+                                                <p
+                                                    class="font-diatype leading-normal -tracking-[0.02em] text-[.815rem] md:text-sm text-[#aaa]">
+                                                    30 servings</p>
+                                            </div>
+                                        </div>
                                         <div>
-                                            <h4
-                                                class="font-diatype font-medium text-base md:text-lg -tracking-[0.02em] flex items-center">
-                                                Subscribe & Save 15% <span
-                                                    class="tracking-normal text-[.63rem] inline-block py-1.5 px-2.75 text-white bg-gradient-to-r from-[#F9AD57] via-[#C75361] to-[#C861C4] rounded-full ml-2.5 leading-[1.2]">Most
-                                                    Popular</span>
-                                            </h4>
+                                            <p class="font-diatype font-medium text-base md:text-lg -tracking-[0.02em]">
+                                                <del class="font-normal text-[#aaa] mr-2.5">$125</del> $125
+                                            </p>
                                             <p
-                                                class="font-diatype leading-normal -tracking-[0.02em] text-[.815rem] md:text-sm text-[#aaa]">
-                                                30 servings</p>
+                                                class="font-diatype leading-normal -tracking-[0.02em] text-xs md:text-sm text-[#aaa]">
+                                                ($0.87/per serving)</p>
                                         </div>
                                     </div>
-                                    <div>
-                                        <p class="font-diatype font-medium text-base md:text-lg -tracking-[0.02em]">
-                                            <del class="font-normal text-[#aaa] mr-2.5">$125</del> $125
-                                        </p>
-                                        <p
-                                            class="font-diatype leading-normal -tracking-[0.02em] text-xs md:text-sm text-[#aaa]">
-                                            ($0.87/per serving)</p>
+                                    <div
+                                        class="mt-3 border-1 border-black rounded-lg px-3 py-1 flex justify-between items-center">
+                                        <p class="font-diatype text-sm md:text-base -tracking-[0.02em]">Delivery Every
+                                            30 Days</p>
+                                        <img class="w-6 rotate-180 shrink-0" src="assets/images/icons/chevron-up.svg"
+                                            alt="">
                                     </div>
-                                </div>
-                                <div class="mt-3 border-1 border-black rounded-lg px-3 py-1 flex justify-between">
-                                    <p class="font-diatype text-sm md:text-base -tracking-[0.02em]">Delivery Every 30
-                                        Days</p>
-                                    <img class="w-6 rotate-180 shrink-0" src="assets/images/icons/chevron-up.svg"
-                                        alt="">
-                                </div>
-                                <ul class="mt-3 space-y-0.5">
-                                    <li
-                                        class="flex items-center gap-2.5 font-diatype text-xs md:text-sm leading-normal -tracking-[0.02em]">
-                                        <img class="w-4" src="assets/images/icons/check-2.svg" alt="">Save 15% on every
-                                        subscription
-                                    </li>
-                                    <li
-                                        class="flex items-center gap-2.5 font-diatype text-xs md:text-sm leading-normal -tracking-[0.02em]">
-                                        <img class="w-5" src="assets/images/icons/refresh.svg" alt="">Free shipping in
-                                        the
-                                        contiguous US
-                                    </li>
-                                    <li
-                                        class="flex items-center gap-2.5 font-diatype text-xs md:text-sm leading-normal -tracking-[0.02em]">
-                                        <img class="w-5" src="assets/images/icons/pause.svg" alt="">No commitment,
-                                        pause or cancel anytime
-                                    </li>
-                                </ul>
-                                <div class="flex justify-between gap-4 mt-6 mb-8">
-                                    <label for="bottle-1" class="cursor-pointer w-full">
-                                        <input type="radio" hidden>
-                                        <span
-                                            class="block text-center w-full py-2 border-1 border-[#A4A7AE] rounded-3xl font-diatype font-medium text-sm md:text-base leading-[1.2]">1
-                                            Bottle
-                                            <br> 30
-                                            Servings</span>
-                                    </label>
+                                    <ul class="mt-3 space-y-0.5">
+                                        <li
+                                            class="flex items-center gap-2.5 font-diatype text-xs md:text-sm leading-normal -tracking-[0.02em]">
+                                            <img class="w-4" src="assets/images/icons/check-2.svg" alt="">Save 15% on
+                                            every
+                                            subscription
+                                        </li>
+                                        <li
+                                            class="flex items-center gap-2.5 font-diatype text-xs md:text-sm leading-normal -tracking-[0.02em]">
+                                            <img class="w-5" src="assets/images/icons/refresh.svg" alt="">Free shipping
+                                            in
+                                            the
+                                            contiguous US
+                                        </li>
+                                        <li
+                                            class="flex items-center gap-2.5 font-diatype text-xs md:text-sm leading-normal -tracking-[0.02em]">
+                                            <img class="w-5" src="assets/images/icons/pause.svg" alt="">No commitment,
+                                            pause or cancel anytime
+                                        </li>
+                                    </ul>
                                 </div>
                             </label>
+                            <div class="flex justify-between gap-4 mt-6 mb-5 md:mb-8">
+                                <label for="bottle-1" class="cursor-pointer w-full">
+                                    <input type="radio" checked hidden class="peer" name="bottle" id="bottle-1">
+                                    <span
+                                        class="block peer-checked:bg-marine peer-checked:text-white text-center w-full py-2 border-1 border-[#A4A7AE] rounded-lg md:rounded-3xl font-diatype font-medium text-sm md:text-base leading-[1.2]">1
+                                        Bottle <br> 30 Servings</span>
+                                </label>
+                                <label for="bottle-3" class="cursor-pointer w-full">
+                                    <input type="radio" hidden class="peer" name="bottle" id="bottle-3">
+                                    <span
+                                        class="block peer-checked:bg-marine peer-checked:text-white text-center w-full py-2 border-1 border-[#A4A7AE] rounded-lg md:rounded-3xl font-diatype font-medium text-sm md:text-base leading-[1.2]">3
+                                        Bottle <br> 90 Servings</span>
+                                </label>
+                                <label for="bottle-6" class="cursor-pointer w-full">
+                                    <input type="radio" hidden class="peer" name="bottle" id="bottle-6">
+                                    <span
+                                        class="block peer-checked:bg-marine peer-checked:text-white text-center w-full py-2 border-1 border-[#A4A7AE] rounded-lg md:rounded-3xl font-diatype font-medium text-sm md:text-base leading-[1.2]">6
+                                        Bottle <br> 180 Servings</span>
+                                </label>
+                            </div>
+                            <button type="submit"
+                                class="flex w-full justify-center items-center gap-3 py-4 px-4 md:px-6 text-white text-xl leading-normal font-diatype -tracking-[0.02em] bg-gradient-to-r from-[#F9AD57] via-[#C75361] to-[#C861C4] rounded-3xl">Add
+                                Subscription To Cart
+                                <img class="w-4 md:w-6" src="assets/images/icons/arrow-right.svg" alt=""></button>
+                            <p class="mt-4 text-center font-diatype-mono text-xs leading-normal -tracking-[0.02em]">Free
+                                shipping over $47</p>
+
                         </form>
 
-                        <div class="accordion-area banner max-w-3xl mx-auto mt-16 border-t-1 border-[#CDD2CF]">
+                        <div class="accordion-area banner max-w-3xl mx-auto mt-8 border-t-1 border-[#CDD2CF]">
                             <div class="accordion-item">
                                 <h2
-                                    class="accordion-head flex items-center justify-between cursor-pointer md:font-diatype-mono font-diatype md:font-normal font-medium text-base md:text-lg -tracking-[0.02em]">
+                                    class="accordion-head flex items-center justify-between cursor-pointer md:font-diatype-mono font-diatype md:font-normal font-medium text-base md:text-lg -tracking-[0.02em] open">
                                     <span>Key Benefits</span>
                                     <img class="w-6 acc-icon" src="assets/images/icons/chevron-up.svg" alt="">
                                 </h2>
-                                <div class="accordion-content">
+                                <div class="accordion-content open" style="max-height: 300px;">
                                     <div class="accordion-body font-diatype text-sm md:text-base">
                                         <p>Try a bag of the healthiest, best-tasting salt in the world. Richer,
                                             crunchier, and tastier than chemically processed “supermarket salt”, Colima
@@ -1251,8 +1285,494 @@
         </section>
 
 
-        <!-- rating -->
-        <h2 class="text-center text-4xl">Need to work here</h2>
+        <!-- real review -->
+        <section class="py-24 hidden md:block">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center">
+                    <h2 class="text-[3.5rem] leading-[1.2] mb-6">Real Reviews with Real Results</h2>
+                    <p class="text-lg font-diatype leading-normal -tracking-[0.02em]">Real Reviews with Real Results</p>
+                </div>
+                <div class="mt-8 border-1 border-gray-200 px-4 py-6 rounded-2xl flex items-end justify-between">
+                    <div class="w-46 shrink-0">
+                        <div class="flex justify-between items-center">
+                            <p class="text-[3.63rem] leading-none">4.5</p>
+                            <div class="flex gap-0.25">
+                                <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                <img class="w-4" src="assets/images/icons/star-half.svg" alt="">
+                            </div>
+                        </div>
+                        <p class="font-semibold font-inter text-sm text-gray-700">Based on 3,433 Reviews</p>
+                        <button
+                            class="mt-8.5 text-base font-diatype font-bold block w-full bg-[#194E8F] text-center py-2.5 rounded-lg text-white">Write
+                            a review</button>
+                    </div>
+                    <div class="w-70 shrink-0">
+                        <ul class="space-y-2.5">
+                            <li class="flex items-center">
+                                <div class="flex w-25 shrink-0 mr-5">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                </div>
+                                <div class="relative w-22.5 shrink-0 mr-3">
+                                    <div class="bg-gray-300 rounded-sm h-2 w-full"></div>
+                                    <div class="bg-[#FDB022] rounded-sm h-2 w-10/12 absolute top-0 left-0"></div>
+                                </div>
+                                <p class="w-12.5 shrink-0 font-medium text-sm font-inter">(2,746)</p>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="flex w-25 shrink-0 mr-5">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star-empty.svg" alt="">
+                                </div>
+                                <div class="relative w-22.5 shrink-0 mr-3">
+                                    <div class="bg-gray-300 rounded-sm h-2 w-full"></div>
+                                    <div class="bg-[#FDB022] rounded-sm h-2 w-4/12 absolute top-0 left-0"></div>
+                                </div>
+                                <p class="w-12.5 shrink-0 font-medium text-sm font-inter">(251)</p>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="flex w-25 shrink-0 mr-5">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star-empty.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star-empty.svg" alt="">
+                                </div>
+                                <div class="relative w-22.5 shrink-0 mr-3">
+                                    <div class="bg-gray-300 rounded-sm h-2 w-full"></div>
+                                    <div class="bg-[#FDB022] rounded-sm h-2 w-3/12 absolute top-0 left-0"></div>
+                                </div>
+                                <p class="w-12.5 shrink-0 font-medium text-sm font-inter">(166)</p>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="flex w-25 shrink-0 mr-5">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star-empty.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star-empty.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star-empty.svg" alt="">
+                                </div>
+                                <div class="relative w-22.5 shrink-0 mr-3">
+                                    <div class="bg-gray-300 rounded-sm h-2 w-full"></div>
+                                    <div class="bg-[#FDB022] rounded-sm h-2 w-2/12 absolute top-0 left-0"></div>
+                                </div>
+                                <p class="w-12.5 shrink-0 font-medium text-sm font-inter">(108)</p>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="flex w-25 shrink-0 mr-5">
+                                    <img class="w-4" src="assets/images/icons/star.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star-empty.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star-empty.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star-empty.svg" alt="">
+                                    <img class="w-4" src="assets/images/icons/star-empty.svg" alt="">
+                                </div>
+                                <div class="relative w-22.5 shrink-0 mr-3">
+                                    <div class="bg-gray-300 rounded-sm h-2 w-full"></div>
+                                    <div class="bg-[#FDB022] rounded-sm h-2 w-3/12 absolute top-0 left-0"></div>
+                                </div>
+                                <p class="w-12.5 shrink-0 font-medium text-sm font-inter">(162)</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="grid grid-cols-3 gap-x-2 gap-y-2.5 w-56.5 shrink-0">
+                        <div>
+                            <img class="rounded-lg w-full" src="assets/images/review-1.jpg" alt="">
+                        </div>
+                        <div>
+                            <img class="rounded-lg w-full" src="assets/images/review-2.jpg" alt="">
+                        </div>
+                        <div>
+                            <img class="rounded-lg w-full" src="assets/images/review-3.jpg" alt="">
+                        </div>
+                        <div>
+                            <img class="rounded-lg w-full" src="assets/images/review-4.jpg" alt="">
+                        </div>
+                        <div>
+                            <img class="rounded-lg w-full" src="assets/images/review-5.jpg" alt="">
+                        </div>
+                        <div>
+                            <img class="rounded-lg w-full" src="assets/images/review-6.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border-1 border-gray-100 bg-gray-50 p-1.5 rounded-lg flex gap-2 mt-8">
+                    <button data-target="rev-btn"
+                        class="rev-tab-btn active w-full flex justify-center gap-2 items-center py-2.5 font-inter text-gray-500 font-semibold text-base">
+                        Reviews
+                        <span
+                            class=" text-gray-700 bg-gray-100 text-sm font-medium px-2.5 py-0.5 rounded-full">3,469</span>
+                    </button>
+                    <button data-target="question-btn"
+                        class=" rev-tab-btn w-full flex justify-center gap-2 items-center py-2.5 font-inter text-gray-500 font-semibold text-base">
+                        Questions
+                        <span class="text-gray-700 bg-gray-100 text-sm font-medium px-2.5 py-0.5 rounded-full">10</span>
+                    </button>
+                    <button data-target="ask-btn"
+                        class=" rev-tab-btn w-full justify-center flex gap-2 items-center py-2.5 font-inter text-gray-500 font-semibold text-base">
+                        Ask a Question
+                    </button>
+                    <button data-target="write-btn"
+                        class="rev-tab-btn w-full flex justify-center gap-2 items-center py-2.5 font-inter text-gray-500 font-semibold text-base">
+                        Write a Review
+                    </button>
+                </div>
+                <div class="pt-8">
+                    <div class="rev-content active" id="rev-btn">
+                        <div class="flex gap-6">
+                            <div class="w-full">
+                                <input type="search"
+                                    class="rounded-xl border-1 border-gray-300 py-2 focus:outline-none px-3.5 w-full font-inter text-base text-gray-500"
+                                    placeholder="🔍 Search Reviews">
+                            </div>
+                            <div class="w-full">
+                                <select name=""
+                                    class="rounded-xl border-1 border-gray-300 py-2 focus:outline-none px-3.5 w-full font-inter text-base text-gray-500"
+                                    id="">
+                                    <option value="helpful">👍 Most Helpful</option>
+                                    <option value="helpful">Reviews</option>
+                                    <option value="helpful">Helpful</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="space-y-6 font-inter mt-8">
+                            <div class="border-2 border-gray-200 rounded-2xl px-6 pt-6 pb-7">
+                                <div class="flex justify-between">
+                                    <div>
+                                        <div class="flex mb-1">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                        </div>
+                                        <h3 class="text-lg font-semibold flex gap-2">Thyroid Renew Works Magic
+                                            <span
+                                                class="flex items-center py-0.5 pr-2.5 pl-1 bg-blue-50 text-blue-700 font-medium text-sm gap-1.5 rounded-full">
+                                                <img class="w-4" src="assets/images/icons/verified.svg" alt="">
+                                                Verified Buyer
+                                            </span>
+                                        </h3>
+
+                                    </div>
+                                    <p class=" text-sm leading-normal text-black opacity-70">04/10/2025</p>
+                                </div>
+                                <p class="py-4 text-base text-gray-600">"Lorem ipsum dolor sit amet, consectetur
+                                    adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus,
+                                    mi quis viverra ornare."</p>
+
+                                <div class="flex gap-3 items-center">
+                                    <div>
+                                        <img class="h-10 w-10 rounded-full object-cover" src="assets/images/olivia.jpg"
+                                            alt="">
+                                    </div>
+                                    <div>
+                                        <h4>Olivia Rhye</h4>
+                                        <span
+                                            class="flex items-center py-0.5 pr-2.5 pl-1 bg-blue-50 text-blue-700 font-medium text-sm gap-1.5 rounded-full"><img
+                                                class="w-4 h-4 rounded-full" src="assets/images/icons/US-flug.svg"
+                                                alt="">
+                                            United States
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <div class="flex justify-between items-center mt-4">
+                                    <button class="flex items-center gap-2 text-base font-medium text-gray-600">
+                                        <img src="assets/images/icons/share-03.svg" alt="">
+                                        Share
+                                    </button>
+                                    <p class="flex gap-2 text-sm">
+                                        Was this helpful?
+                                        <button class="flex gap-2 items-center"><img class="w-4"
+                                                src="assets/images/icons/thumbs-up.svg" alt="">
+                                            2,495</button>
+                                        <button class="flex gap-2 items-center"><img class="w-4"
+                                                src="assets/images/icons/thumbs-down.svg" alt="">
+                                            2,495</button>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="border-2 border-gray-200 rounded-2xl px-6 pt-6 pb-7">
+                                <div class="flex justify-between">
+                                    <div>
+                                        <div class="flex mb-1">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                        </div>
+                                        <h3 class="text-lg font-semibold flex gap-2">Thyroid Renew Works Magic
+                                            <span
+                                                class="flex items-center py-0.5 pr-2.5 pl-1 bg-blue-50 text-blue-700 font-medium text-sm gap-1.5 rounded-full">
+                                                <img class="w-4" src="assets/images/icons/verified.svg" alt="">
+                                                Verified Buyer
+                                            </span>
+                                        </h3>
+
+                                    </div>
+                                    <p class=" text-sm leading-normal text-black opacity-70">04/10/2025</p>
+                                </div>
+                                <p class="py-4 text-base text-gray-600">"Lorem ipsum dolor sit amet, consectetur
+                                    adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus,
+                                    mi quis viverra ornare."</p>
+
+                                <div class="flex gap-3 items-center">
+                                    <div>
+                                        <img class="h-10 w-10 rounded-full object-cover" src="assets/images/olivia.jpg"
+                                            alt="">
+                                    </div>
+                                    <div>
+                                        <h4>Olivia Rhye</h4>
+                                        <span
+                                            class="flex items-center py-0.5 pr-2.5 pl-1 bg-blue-50 text-blue-700 font-medium text-sm gap-1.5 rounded-full"><img
+                                                class="w-4 h-4 rounded-full" src="assets/images/icons/US-flug.svg"
+                                                alt="">
+                                            United States
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <div class="flex justify-between items-center mt-4">
+                                    <button class="flex items-center gap-2 text-base font-medium text-gray-600">
+                                        <img src="assets/images/icons/share-03.svg" alt="">
+                                        Share
+                                    </button>
+                                    <p class="flex gap-2 text-sm">
+                                        Was this helpful?
+                                        <button class="flex gap-2 items-center"><img class="w-4"
+                                                src="assets/images/icons/thumbs-up.svg" alt="">
+                                            2,495</button>
+                                        <button class="flex gap-2 items-center"><img class="w-4"
+                                                src="assets/images/icons/thumbs-down.svg" alt="">
+                                            2,495</button>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="border-2 border-gray-200 rounded-2xl px-6 pt-6 pb-7">
+                                <div class="flex justify-between">
+                                    <div>
+                                        <div class="flex mb-1">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                        </div>
+                                        <h3 class="text-lg font-semibold flex gap-2">Thyroid Renew Works Magic
+                                            <span
+                                                class="flex items-center py-0.5 pr-2.5 pl-1 bg-blue-50 text-blue-700 font-medium text-sm gap-1.5 rounded-full">
+                                                <img class="w-4" src="assets/images/icons/verified.svg" alt="">
+                                                Verified Buyer
+                                            </span>
+                                        </h3>
+
+                                    </div>
+                                    <p class=" text-sm leading-normal text-black opacity-70">04/10/2025</p>
+                                </div>
+                                <p class="py-4 text-base text-gray-600">"Lorem ipsum dolor sit amet, consectetur
+                                    adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus,
+                                    mi quis viverra ornare."</p>
+
+                                <div class="flex gap-3 items-center">
+                                    <div>
+                                        <img class="h-10 w-10 rounded-full object-cover" src="assets/images/olivia.jpg"
+                                            alt="">
+                                    </div>
+                                    <div>
+                                        <h4>Olivia Rhye</h4>
+                                        <span
+                                            class="flex items-center py-0.5 pr-2.5 pl-1 bg-blue-50 text-blue-700 font-medium text-sm gap-1.5 rounded-full"><img
+                                                class="w-4 h-4 rounded-full" src="assets/images/icons/US-flug.svg"
+                                                alt="">
+                                            United States
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <div class="flex justify-between items-center mt-4">
+                                    <button class="flex items-center gap-2 text-base font-medium text-gray-600">
+                                        <img src="assets/images/icons/share-03.svg" alt="">
+                                        Share
+                                    </button>
+                                    <p class="flex gap-2 text-sm">
+                                        Was this helpful?
+                                        <button class="flex gap-2 items-center"><img class="w-4"
+                                                src="assets/images/icons/thumbs-up.svg" alt="">
+                                            2,495</button>
+                                        <button class="flex gap-2 items-center"><img class="w-4"
+                                                src="assets/images/icons/thumbs-down.svg" alt="">
+                                            2,495</button>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="border-2 border-gray-200 rounded-2xl px-6 pt-6 pb-7">
+                                <div class="flex justify-between">
+                                    <div>
+                                        <div class="flex mb-1">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                        </div>
+                                        <h3 class="text-lg font-semibold flex gap-2">Thyroid Renew Works Magic
+                                            <span
+                                                class="flex items-center py-0.5 pr-2.5 pl-1 bg-blue-50 text-blue-700 font-medium text-sm gap-1.5 rounded-full">
+                                                <img class="w-4" src="assets/images/icons/verified.svg" alt="">
+                                                Verified Buyer
+                                            </span>
+                                        </h3>
+
+                                    </div>
+                                    <p class=" text-sm leading-normal text-black opacity-70">04/10/2025</p>
+                                </div>
+                                <p class="py-4 text-base text-gray-600">"Lorem ipsum dolor sit amet, consectetur
+                                    adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus,
+                                    mi quis viverra ornare."</p>
+
+                                <div class="flex gap-3 items-center">
+                                    <div>
+                                        <img class="h-10 w-10 rounded-full object-cover" src="assets/images/olivia.jpg"
+                                            alt="">
+                                    </div>
+                                    <div>
+                                        <h4>Olivia Rhye</h4>
+                                        <span
+                                            class="flex items-center py-0.5 pr-2.5 pl-1 bg-blue-50 text-blue-700 font-medium text-sm gap-1.5 rounded-full"><img
+                                                class="w-4 h-4 rounded-full" src="assets/images/icons/US-flug.svg"
+                                                alt="">
+                                            United States
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <div class="flex justify-between items-center mt-4">
+                                    <button class="flex items-center gap-2 text-base font-medium text-gray-600">
+                                        <img src="assets/images/icons/share-03.svg" alt="">
+                                        Share
+                                    </button>
+                                    <p class="flex gap-2 text-sm">
+                                        Was this helpful?
+                                        <button class="flex gap-2 items-center"><img class="w-4"
+                                                src="assets/images/icons/thumbs-up.svg" alt="">
+                                            2,495</button>
+                                        <button class="flex gap-2 items-center"><img class="w-4"
+                                                src="assets/images/icons/thumbs-down.svg" alt="">
+                                            2,495</button>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="border-2 border-gray-200 rounded-2xl px-6 pt-6 pb-7">
+                                <div class="flex justify-between">
+                                    <div>
+                                        <div class="flex mb-1">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                            <img class="w-5" src="assets/images/icons/star.svg" alt="">
+                                        </div>
+                                        <h3 class="text-lg font-semibold flex gap-2">Thyroid Renew Works Magic
+                                            <span
+                                                class="flex items-center py-0.5 pr-2.5 pl-1 bg-blue-50 text-blue-700 font-medium text-sm gap-1.5 rounded-full">
+                                                <img class="w-4" src="assets/images/icons/verified.svg" alt="">
+                                                Verified Buyer
+                                            </span>
+                                        </h3>
+
+                                    </div>
+                                    <p class=" text-sm leading-normal text-black opacity-70">04/10/2025</p>
+                                </div>
+                                <p class="py-4 text-base text-gray-600">"Lorem ipsum dolor sit amet, consectetur
+                                    adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus,
+                                    mi quis viverra ornare."</p>
+
+                                <div class="flex gap-3 items-center">
+                                    <div>
+                                        <img class="h-10 w-10 rounded-full object-cover" src="assets/images/olivia.jpg"
+                                            alt="">
+                                    </div>
+                                    <div>
+                                        <h4>Olivia Rhye</h4>
+                                        <span
+                                            class="flex items-center py-0.5 pr-2.5 pl-1 bg-blue-50 text-blue-700 font-medium text-sm gap-1.5 rounded-full"><img
+                                                class="w-4 h-4 rounded-full" src="assets/images/icons/US-flug.svg"
+                                                alt="">
+                                            United States
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <div class="flex justify-between items-center mt-4">
+                                    <button class="flex items-center gap-2 text-base font-medium text-gray-600">
+                                        <img src="assets/images/icons/share-03.svg" alt="">
+                                        Share
+                                    </button>
+                                    <p class="flex gap-2 text-sm">
+                                        Was this helpful?
+                                        <button class="flex gap-2 items-center"><img class="w-4"
+                                                src="assets/images/icons/thumbs-up.svg" alt="">
+                                            2,495</button>
+                                        <button class="flex gap-2 items-center"><img class="w-4"
+                                                src="assets/images/icons/thumbs-down.svg" alt="">
+                                            2,495</button>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8 px-6 pt-3 pb-4 border-t-1 border-gray-200 flex justify-between">
+                            <button
+                                class="border-1 font-inter border-gray-300 py-2 px-3.5 rounded-lg flex gap-2 items-center font-semibold text-sm text-gray-700">
+                                <img class="w-5 rotate-270" src="assets/images/icons/chevron-up.svg" alt="">
+                                Previous
+                            </button>
+                            <div class="flex items-center gap-0.5">
+                                <button
+                                    class="pagination-btn active font-inter h-10 w-10 flex items-center justify-center rounded-full font-semibold text-sm text-gray-600">1</button>
+                                <button
+                                    class="pagination-btn font-inter h-10 w-10 flex items-center justify-center rounded-full font-semibold text-sm text-gray-600">2</button>
+                                <button
+                                    class="pagination-btn font-inter h-10 w-10 flex items-center justify-center rounded-full font-semibold text-sm text-gray-600">3</button>
+                                <button
+                                    class="pagination-btn font-inter h-10 w-10 flex items-center justify-center rounded-full font-semibold text-sm text-gray-600">...</button>
+                                <button
+                                    class="pagination-btn font-inter h-10 w-10 flex items-center justify-center rounded-full font-semibold text-sm text-gray-600">8</button>
+                                <button
+                                    class="pagination-btn font-inter h-10 w-10 flex items-center justify-center rounded-full font-semibold text-sm text-gray-600">9</button>
+                                <button
+                                    class="pagination-btn font-inter h-10 w-10 flex items-center justify-center rounded-full font-semibold text-sm text-gray-600">10</button>
+                            </div>
+                            <button
+                                class="border-1 font-inter border-gray-300 py-2 px-3.5 rounded-lg flex gap-2 items-center font-semibold text-sm text-gray-700">
+                                Next
+                                <img class="w-5 rotate-90" src="assets/images/icons/chevron-up.svg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                    <div class="rev-content" id="question-btn">
+                        <h2 class="text-center text-4xl">There are no content at this moment</h2>
+                    </div>
+                    <div class="rev-content" id="ask-btn">
+                        <h2 class="text-center text-4xl">There are no content at this moment</h2>
+                    </div>
+                    <div class="rev-content" id="write-btn">
+                        <h2 class="text-center text-4xl">There are no content at this moment</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
 
 
         <!-- money back guarantee. -->

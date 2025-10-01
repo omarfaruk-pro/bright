@@ -35,6 +35,11 @@
     @apply mx-auto max-w-[84rem] px-5 sm:px-4;
 }
 
+button,
+a {
+    @apply cursor-pointer;
+}
+
 .tracking {
     @apply tracking-wider;
 }
@@ -291,4 +296,35 @@
     padding-bottom: 1.5rem;
     max-width: 100%;
     margin-top: 0;
+}
+
+.pagination-btn.active {
+    background-color: #F9FAFB;
+}
+
+.rev-tab-btn.active {
+    background-color: white;
+    box-shadow: 0px 1px 3px rgba(16, 24, 40, 0.1), 0px 1px 2px rgba(16, 24, 40, 0.06);
+    color: #344054;
+    border-radius: .4rem;
+    border-left: 0;
+}
+
+.rev-content {
+    display: none;
+}
+
+.rev-content.active {
+    display: block;
+    animation: revContentShow 0.3s ease-in-out;
+}
+
+@keyframes revContentShow {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
 }
